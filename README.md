@@ -1,6 +1,22 @@
 # 💫 About Me:
-Hi there! 👋<br><br>I'm Shashi, a second-year Data Science student with a passion for coding and problem-solving. I'm currently focused on improving my programming skills, learning Python, and building projects to gain hands-on experience.<br><br>🐍 Passionate about Python development<br>💻 Building projects and exploring new concepts<br>📚 Continuously learning and growing as a developer<br>🚀 Working towards becoming a skilled software and data professional<br><br>Thanks for stopping by my GitHub profile!
 
+Hi, I'm **Shashi** 👋
+
+I'm an aspiring Software and Data Professional with a passion for learning and building practical solutions using Python.
+
+### Primary Interests
+- 🐍 Python Programming
+- 📊 Data Science
+- 💻 Software Development
+- ☁️ DevOps
+- 🔐 Cybersecurity & Cryptography
+- 📁 Data Handling & Automation
+
+I believe in learning by building, which is why I regularly develop projects to strengthen my programming skills and gain hands-on experience with real-world applications.
+
+I'm currently focused on expanding my technical foundation through project-based learning while exploring software development, DevOps practices, cybersecurity concepts, and data-driven technologies.
+
+Thank you for visiting my GitHub profile!
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shashiiisharmaaa) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shashi-sharma-a02043382) [![Codepen](https://img.shields.io/badge/Codepen-000000?logo=codepen&logoColor=white)](https://codepen.io/shashi-sharma16) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shashisharma.ss71@gmail.com) 
